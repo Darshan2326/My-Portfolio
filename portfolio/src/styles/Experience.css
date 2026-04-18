@@ -1,0 +1,171 @@
+.experience {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 1) 0%, rgba(20, 30, 60, 0.5) 100%);
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(180deg, #3b82f6, #8b5cf6, transparent);
+  top: 0;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+  grid-column: 1;
+  animation: slideInRight 0.8s ease;
+}
+
+.timeline-item:nth-child(odd) .timeline-marker {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
+.timeline-item:nth-child(even) {
+  grid-template-columns: 1fr 1fr;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+  grid-column: 2;
+  animation: slideInLeft 0.8s ease;
+}
+
+.timeline-item:nth-child(even) .timeline-marker {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
+@media (max-width: 768px) {
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-left: 60px;
+  }
+
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-content,
+  .timeline-item:nth-child(even) .timeline-content {
+    grid-column: 1;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-marker,
+  .timeline-item:nth-child(even) .timeline-marker {
+    grid-column: 1;
+  }
+}
+
+.timeline-marker {
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px rgba(59, 130, 246, 0.2);
+  transition: all 0.3s ease;
+}
+
+.timeline-item:hover .timeline-marker {
+  box-shadow: 0 0 0 12px rgba(59, 130, 246, 0.4);
+  transform: scale(1.2);
+}
+
+.timeline-content {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+  border-color: rgba(59, 130, 246, 0.4);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.15);
+}
+
+.exp-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 0.5rem;
+}
+
+.exp-company {
+  font-size: 1.1rem;
+  color: #3b82f6;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.exp-meta {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 1rem;
+}
+
+.exp-description {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.exp-description li {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.exp-description li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .timeline-content {
+    padding: 1.5rem 1rem;
+  }
+
+  .exp-title {
+    font-size: 1.2rem;
+  }
+
+  .exp-company {
+    font-size: 1rem;
+  }
+
+  .exp-description li {
+    font-size: 0.9rem;
+  }
+}

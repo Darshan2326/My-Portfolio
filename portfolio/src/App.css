@@ -1,0 +1,7 @@
+/* App.css - All styling is handled by component CSS files in /styles folder */
+/* This ensures clean separation of concerns and modular styling */
+
+#root {
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,77 @@
+Darshan Ramani
+Software Developer
++91 8866004137 — darshan.ramani.099@gmail.com — GitHub — LinkedIn
+Summary
+Results-driven Software Developer with 1+ year of experience building high-performance mobile and web applications. Proficient in Flutter, Dart, React.js, FastAPI, and REST API integration. Skilled in frontend and backend
+development, state management with GetX, CI/CD deployment, and database management with MongoDB, MySQL,
+and SQLite. Experienced in testing, automation, and delivering scalable, user-friendly solutions. Passionate about
+learning new technologies and contributing to impactful projects.
+Skills
+• Mobile: Flutter, Dart, FlutterFlow , XML , JAVA App
+• Web: JavaScript, React.js, HTML, CSS , AWS
+• Backend: REST APIs, MongoDB, MySQL, SQLite , Python FastAPI
+• Tools: Git, GitHub, Firebase, CI/CD , Docker , Jenkins
+• Testing: Automation, Manual, Selenium (Java) , smoke testing , Test Case , Defect Life Scycle , SDLC
+• Other: GetX, API Integration , Excel , N8N autometion Tool , Gen AI , Model Training
+Experience
+Flutter Developer Intern Mar 2024 – Jun 2024
+CodeBuzz, Surat Gujrat
+• Developed scalable Flutter applications with performance optimization.
+• Integrated REST APIs and collaborated with backend teams.
+• Implemented GetX for efficient state management.
+• Improved scalability of WellnessZ: My Coach - Client App.
+• Creating UI and Integrate the API
+• Worked with Firebase and deployment workflows.
+Software Developer July 2025 - Present
+Vaps Technosoft Pvt. Ltd. - Bengaluru , Karanataka
+• Handaling and co-ordinate with the clients and make bug free ERP software.
+• Performed manual and functional testing of applications to ensure quality and reliability.
+• Assisted in software implementation and deployment across client environments.
+• Supported operational workflows and contributed to process improvements.
+• Debugged, tested, writing the test case and improved performance of software.
+• Collaborated on scalable solutions.
+Projects
+App :- Zencart E-commerce App Link
+Skills :- Flutter, Firebase, SQL, GetX, REST API
+Mentor :- Dr. M.N Nachappa
+Team Size :- 4 Members
+Document :- GoogleDrive
+• This is my major project in post graduation where my guide and mentor was professor Dr M.N nachappa sir.
+• we Built ready to deploy and scalable e-commerce app connecting users with wholesalers and sell the product in
+Karanataka.
+• in this project i handle the frontend for design the UI and make it unfriendly with the balancing the performance
+for that i Used GetX for optimized performance.
+• i really enjoy this project i learn so many things in Flutter Development.
+Crypto Exchanger Bot Link
+Skills :- JavaScript, MongoDB, PayPal API, Blockchain
+Team :- 4 Members
+• This is the project of hackthon where we created crypto exchange bot for pepole who want to exchange the crypto
+currency.
+• this is the autometion boat where we use Discord server to meet two people who want to exchange the crypto ,
+there is some verification process in discord for a security perpose. that all things hendle by my team mates
+• my contibution in this project is i create the frontend in javascript , HTML and css.
+1
+• we Developed Discord bot for cryptocurrency exchange.
+Sweet Shop Management (Frontend) Link
+Skills :- React.js, MongoDB, Flask, JWT token , Github , Versel Deployment , REST API
+• This project is based on React.js, where I learned CRUD operations using a Python Flask backend and a MongoDB
+database with JWT authentication and protected routes.
+• With a single login page, users can log in as either a Buyer or an Admin. Both have different privileges within the
+project.
+• Built CRUD operations and protected routes.
+• i learn react js and mongoDB , i get to know more about the token and protected toutes.
+Sweet Shop Management (Backend) Link
+Skills :- FastAPI, JWT token, Authentication, Web API, CRUD, CI/CD
+Preview :- Linkedin
+• A FastAPI-based backend for a sweet shop management system with user authentication and inventory management.
+• I learn Vercel and Render deployment with Github and gain my CICD skill , i learn the new errors that I didn’t
+heread yet during the deployment.
+• Backend Is live in render website where i can perform CICD ”https://incubyte-sweetshop-backend.onrender.com/”
+• i Developed backend Python Fast APIs with authentication and Protected.
+• Integrated CI/CD with the Github and deployed on Render.
+Education
+PG :- M.Sc. Computer Science & IT Aug 2023 – May 2025
+Jain University, Bangalore
+UG :- Bachelor of Computer Applications Jun 2020 – May 2023
+Udhana Citizen College, Surat
+2
